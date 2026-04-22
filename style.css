@@ -1,0 +1,97 @@
+body {
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+    color: #2e2e2e;
+    background: url('https://i.pinimg.com/736x/b6/92/98/b69298baecdff3a3691bcf2577e684ca.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+h1 {
+    font-size: 60px;
+    letter-spacing: 5px;
+    color: #ff69b4;
+    text-shadow: 2px 2px 4px #fff;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.left, .middle, .right {
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.box {
+    background-color: rgba(255, 182, 193, 0.3);
+    border: 2px dashed #ff69b4;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+#grid, #grid1, #grid2 {
+    font-size: 22px;
+    line-height: 1.8;
+    margin: 20px auto;
+    color: #311200;
+    border: 2px dashed #ff69b4;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: rgba(255, 182, 193, 0.25);
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+input {
+    padding: 10px;
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    border: 2px solid #ff69b4;
+    border-radius: 6px;
+    background-color: #ffe4e1;
+    color: #2e2e2e;
+    outline: none;
+}
+
+button {
+    padding: 10px 18px;
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    margin-top: 10px;
+    background-color: #ff69b4;
+    color: white;
+    border: 2px solid #ff1493;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #ff4fa3;
+}
+
+a {
+    color: #800080;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.leaderboard-box {
+    border: 2px dashed #ff69b4;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: rgba(255, 182, 193, 0.3);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
